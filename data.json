@@ -1,6 +1,6 @@
 {
  "app": "coral-tree-tracker",
- "savedAt": "2026-12-09T13:06:26.382Z",
+ "savedAt": "2026-12-09T18:11:14.147Z",
  "opts": {
   "Coral Health|Corals": [
    "Thriving",
@@ -65,20 +65,20 @@
      "id": "sr1pb0s",
      "name": "B01",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "std": {},
      "tasks": [],
      "x": -0.82,
      "y": -15.39,
      "cleaned": "2026-10-27",
-     "foul": 3
+     "foul": 2
     },
     {
      "id": "ck47cqk",
      "name": "B02",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 3.09,
@@ -98,7 +98,7 @@
       "Tags|Bottom ID Tag": "Meets standards",
       "Tags|Genotype Tag": "Meets standards"
      },
-     "foul": 3,
+     "foul": 2,
      "dn": {
       "Coral Health|Plugs": ""
      }
@@ -107,7 +107,7 @@
      "id": "ai9me24",
      "name": "B03",
      "notes": "",
-     "since": "2026-10-27",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 6,
@@ -130,19 +130,20 @@
      },
      "dn": {
       "Tags|Adoption Tag": "Missing"
-     }
+     },
+     "foul": 2
     },
     {
      "id": "cp2dyns",
      "name": "B04",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 0.28,
      "y": -9.67,
      "cleaned": "2026-10-27",
-     "foul": 3
+     "foul": 2
     },
     {
      "id": "glbg783",
@@ -240,13 +241,13 @@
      "id": "ptxkn0s",
      "name": "B08",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 1.05,
      "y": -0.2,
      "cleaned": "2026-10-27",
-     "foul": 3,
+     "foul": 2,
      "std": {
       "Coral Health|Plugs": "Does not meet standards",
       "Structure|Trays": "Meets standards",
@@ -272,13 +273,13 @@
      "id": "gediwxm",
      "name": "B09",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 4,
      "y": 3,
      "cleaned": "2026-10-28",
-     "foul": 3,
+     "foul": 2,
      "std": {
       "Coral Health|Corals": "Does not meet standards",
       "Coral Health|Plugs": "Meets standards",
@@ -304,13 +305,13 @@
      "id": "0pz79m1",
      "name": "B10",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": -1,
      "y": 5,
      "cleaned": "2026-10-27",
-     "foul": 3
+     "foul": 2
     },
     {
      "id": "tphdrmt",
@@ -376,13 +377,13 @@
      "id": "zqk40se",
      "name": "B13",
      "notes": "",
-     "since": "2026-10-28",
+     "since": "2026-12-09",
      "status": {},
      "tasks": [],
      "x": 2.25,
      "y": 14.91,
      "cleaned": "2026-10-27",
-     "foul": 3,
+     "foul": 2,
      "std": {
       "Coral Health|Corals": "Meets standards",
       "Coral Health|Plugs": "Meets standards",
@@ -408,8 +409,8 @@
      "y": 18.07,
      "notes": "",
      "tasks": [],
-     "foul": 3,
-     "since": "2026-10-28"
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "o06s8qo",
@@ -429,7 +430,7 @@
      "notes": "",
      "tasks": [],
      "foul": 3,
-     "since": "2026-10-28"
+     "since": "2026-12-09"
     }
    ],
    "fixes": [],
@@ -437,9 +438,9 @@
    "grid": 1,
    "snap": true,
    "view": {
-    "cx": -6.478598744450979,
-    "cy": 3.0140923979757135,
-    "k": 14.342387511564697
+    "cx": -5.014086193389551,
+    "cy": 2.3427029816344658,
+    "k": 16.663476933414355
    }
   },
   {
@@ -1169,5 +1170,5 @@
   }
  ],
  "cur": "1il7efq",
- "ts": 1796820906558
+ "ts": 1796839869915
 }
