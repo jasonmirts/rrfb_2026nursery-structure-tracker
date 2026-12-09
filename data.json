@@ -1,6 +1,6 @@
 {
  "app": "coral-tree-tracker",
- "savedAt": "2026-12-09T18:11:14.147Z",
+ "savedAt": "2026-12-09T18:24:29.490Z",
  "opts": {
   "Coral Health|Corals": [
    "Thriving",
@@ -380,8 +380,8 @@
      "since": "2026-12-09",
      "status": {},
      "tasks": [],
-     "x": 2.25,
-     "y": 14.91,
+     "x": 2,
+     "y": 15,
      "cleaned": "2026-10-27",
      "foul": 2,
      "std": {
@@ -438,8 +438,8 @@
    "grid": 1,
    "snap": true,
    "view": {
-    "cx": -5.014086193389551,
-    "cy": 2.3427029816344658,
+    "cx": -5.974269957194336,
+    "cy": 2.5827489225856617,
     "k": 16.663476933414355
    }
   },
@@ -458,7 +458,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "u4pk3xs",
@@ -469,7 +471,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "h4s18gz",
@@ -480,7 +484,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "svyj47l",
@@ -491,7 +497,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "6pe1szl",
@@ -502,7 +510,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "znivf3r",
@@ -513,7 +523,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "16iuhpu",
@@ -524,7 +536,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "tpk31pn",
@@ -535,7 +549,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "8uu9z2c",
@@ -546,7 +562,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "n70nlvy",
@@ -557,7 +575,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "41djqly",
@@ -568,7 +588,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "s8z10m4",
@@ -579,7 +601,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "v3zdm5p",
@@ -590,7 +614,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "gw277bj",
@@ -601,7 +627,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "2zuxbfg",
@@ -612,7 +640,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "j7mu667",
@@ -623,7 +653,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "86xppx2",
@@ -634,7 +666,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "lqr2aj7",
@@ -645,7 +679,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "e6sirr5",
@@ -656,7 +692,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     },
     {
      "id": "d8clag5",
@@ -667,7 +705,9 @@
      "tasks": [],
      "std": {
       "Tags|Top ID Tag": "Meets standards"
-     }
+     },
+     "foul": 2,
+     "since": "2026-12-09"
     }
    ],
    "fixes": [
@@ -682,9 +722,9 @@
    "grid": 1,
    "snap": true,
    "view": {
-    "cx": -8.030511772942145,
-    "cy": -10.355072440129813,
-    "k": 10.75479488276223
+    "cx": -4.470329784274282,
+    "cy": -10.760369138536106,
+    "k": 12.49528896831207
    }
   },
   {
@@ -698,308 +738,396 @@
      "name": "A03",
      "x": -6,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "kkoma5a",
      "name": "B03",
      "x": -6,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "l1t37sv",
      "name": "B05",
      "x": -2,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "26esfdb",
      "name": "B04",
      "x": -4,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "277ige7",
      "name": "A02",
      "x": -8,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "2eh2bwm",
      "name": "C04",
      "x": -4,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "vwhcqun",
      "name": "A06",
      "x": 0,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "fk7jv67",
      "name": "C05",
      "x": -2,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "fhth48x",
      "name": "B01",
      "x": -10,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "0wo73hi",
      "name": "B02",
      "x": -8,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "wwqjufv",
      "name": "A04",
      "x": -4,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "7j4umze",
      "name": "A05",
      "x": -2,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "riak0yp",
      "name": "B07",
      "x": 2,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "zmi57xs",
      "name": "A07",
      "x": 2,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "t9ifmvw",
      "name": "C01",
      "x": -10,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "l1mhlih",
      "name": "A01",
      "x": -10,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "g6z9sa3",
      "name": "C03",
      "x": -6,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "7ud5was",
      "name": "C02",
      "x": -8,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "y1eodu9",
      "name": "C06",
      "x": 0,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "26h3hxy",
      "name": "B06",
      "x": 0,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "9llre9p",
      "name": "C08",
      "x": 4,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "albpc1e",
      "name": "B08",
      "x": 4,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "hfgbs92",
      "name": "A08",
      "x": 4,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "w5ommmg",
      "name": "C07",
      "x": 2,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "nm7nhuj",
      "name": "C09",
      "x": 6,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "s3ycnk8",
      "name": "B09",
      "x": 6,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "jl4dqld",
      "name": "A09",
      "x": 6,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "166dqss",
      "name": "A10",
      "x": 8,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "p9iocfx",
      "name": "C10",
      "x": 8,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "2tdq8wp",
      "name": "B10",
      "x": 8,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "qu20aie",
      "name": "C11",
      "x": 10,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "vqoeu0k",
      "name": "B11",
      "x": 10,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "f3zroko",
      "name": "A12",
      "x": 12,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "rm6952d",
      "name": "A11",
      "x": 10,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "ws5c1ag",
      "name": "C12",
      "x": 12,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "axvx175",
      "name": "B12",
      "x": 12,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "aki5t46",
      "name": "C13",
      "x": 14,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "dp5ascu",
      "name": "B13",
      "x": 14,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "19h90cs",
      "name": "A13",
      "x": 14,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "zf0w3xx",
      "name": "C14",
      "x": 16,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "cpjlp1l",
      "name": "B14",
      "x": 16,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "qx8hliy",
      "name": "A14",
      "x": 16,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "y1ldxzs",
      "name": "C15",
      "x": 18,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "e91dd3d",
      "name": "B15",
      "x": 18,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "oi69nvy",
@@ -1007,8 +1135,8 @@
      "x": 18,
      "y": 4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1017,14 +1145,18 @@
      "name": "C16",
      "x": 20,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "qubh2ih",
      "name": "B16",
      "x": 20,
      "y": 0,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "76totda",
@@ -1032,8 +1164,8 @@
      "x": 20,
      "y": 4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1042,7 +1174,9 @@
      "name": "C17",
      "x": 22,
      "y": -4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "qgzdkwo",
@@ -1050,8 +1184,8 @@
      "x": 22,
      "y": 0,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1061,8 +1195,8 @@
      "x": 22,
      "y": 4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1072,8 +1206,8 @@
      "x": 24,
      "y": -4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1083,8 +1217,8 @@
      "x": 24,
      "y": 0,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1093,7 +1227,9 @@
      "name": "A18",
      "x": 24,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     },
     {
      "id": "kcow9v7",
@@ -1101,8 +1237,8 @@
      "x": 26,
      "y": 0,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1112,8 +1248,8 @@
      "x": 26,
      "y": -4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1123,8 +1259,8 @@
      "x": 26,
      "y": 4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1134,8 +1270,8 @@
      "x": 28,
      "y": -4,
      "notes": "",
-     "foul": 1,
-     "since": "2026-11-09",
+     "foul": 5,
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
      "obs": "2026-11-06"
     },
@@ -1145,9 +1281,9 @@
      "x": 28,
      "y": 0,
      "notes": "",
-     "since": "2026-11-09",
+     "since": "2026-12-09",
      "cleaned": "2026-11-06",
-     "foul": 1,
+     "foul": 5,
      "obs": "2026-11-06"
     },
     {
@@ -1155,7 +1291,9 @@
      "name": "A20",
      "x": 28,
      "y": 4,
-     "notes": ""
+     "notes": "",
+     "foul": 5,
+     "since": "2026-12-09"
     }
    ],
    "fixes": [],
@@ -1170,5 +1308,5 @@
   }
  ],
  "cur": "1il7efq",
- "ts": 1796839869915
+ "ts": 1796840662699
 }
